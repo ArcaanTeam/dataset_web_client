@@ -1,7 +1,84 @@
 {
-  "welcome": "خوش آمدید",
+  "nav": {
+    "dashboard": "داشبورد",
+    "seller": "داشبورد فروشنده",
+    "requests": "درخواست‌ها",
+    "files": "فایل‌ها",
+    "logout": "خروج",
+    "login": "ورود",
+    "signup": "ثبت نام"
+  },
+  "auth": {
+    "login": "ورود",
+    "signup": "ثبت نام",
+    "email": "ایمیل",
+    "password": "رمز عبور",
+    "confirmPassword": "تأیید رمز عبور",
+    "forgotPassword": "رمز عبور را فراموش کرده‌اید؟",
+    "noAccount": "حساب کاربری ندارید؟",
+    "hasAccount": "قبلاً حساب کاربری دارید؟",
+    "signInWith": "ورود با",
+    "signUpWith": "ثبت نام با"
+  },
+  "dashboard": {
+    "title": "بازار مجموعه داده",
+    "subtitle": "کشف و خرید مجموعه داده‌های با کیفیت",
+    "search": "جستجوی مجموعه داده‌ها...",
+    "filter": "فیلتر",
+    "sort": "مرتب‌سازی بر اساس",
+    "viewDetails": "مشاهده جزئیات",
+    "requestAccess": "درخواست دسترسی"
+  },
+  "seller": {
+    "title": "داشبورد فروشنده",
+    "uploadDataset": "آپلود مجموعه داده",
+    "myDatasets": "مجموعه داده‌های من",
+    "requests": "درخواست‌ها",
+    "analytics": "تحلیل‌ها",
+    "totalDatasets": "کل مجموعه داده‌ها",
+    "totalRequests": "کل درخواست‌ها",
+    "revenue": "درآمد",
+    "uploadFile": "آپلود فایل",
+    "dragDrop": "فایل‌ها را اینجا بکشید یا کلیک کنید"
+  },
+  "requests": {
+    "title": "درخواست‌ها",
+    "myRequests": "درخواست‌های من",
+    "adminView": "نمای مدیر",
+    "pending": "در انتظار",
+    "approved": "تأیید شده",
+    "rejected": "رد شده",
+    "approve": "تأیید",
+    "reject": "رد",
+    "viewDetails": "مشاهده جزئیات"
+  },
+  "common": {
+    "loading": "در حال بارگذاری...",
+    "error": "خطا",
+    "success": "موفقیت",
+    "cancel": "لغو",
+    "save": "ذخیره",
+    "delete": "حذف",
+    "edit": "ویرایش",
+    "view": "مشاهده",
+    "download": "دانلود",
+    "upload": "آپلود",
+    "search": "جستجو",
+    "filter": "فیلتر",
+    "sort": "مرتب‌سازی",
+    "name": "نام",
+    "description": "توضیحات",
+    "price": "قیمت",
+    "category": "دسته‌بندی",
+    "size": "اندازه",
+    "format": "فرمت",
+    "created": "ایجاد شده",
+    "updated": "به‌روزرسانی شده",
+    "status": "وضعیت",
+    "actions": "عملیات"
+  },
   "metadata": {
-    "title": "قالب Next.js",
-    "description": "ایجاد شده توسط اپلیکیشن create next app"
+    "title": "بازار مجموعه داده - کشف و خرید مجموعه داده‌های با کیفیت",
+    "description": "بازار مجموعه داده یک پلتفرم برای کشف، خرید و فروش مجموعه داده‌های با کیفیت است. مجموعه داده‌های متنوعی را مرور کنید و به راحتی به آن‌ها دسترسی پیدا کنید."
   }
 }

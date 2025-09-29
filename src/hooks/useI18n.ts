@@ -1,4 +1,9 @@
-import { DEFAULT_LOCALE, isLocaleStringValid, Locale } from "@/config/i18n";
+import {
+  DEFAULT_LOCALE,
+  isLocaleRTL,
+  isLocaleStringValid,
+  Locale,
+} from "@/config/i18n";
 import { Key } from "@/constants/enums";
 import { SET_LOCALE_COOKIE_CONFIG } from "@/constants/frequents";
 import { routing } from "@/i18n/routing";
@@ -75,9 +80,12 @@ export default function useI18n() {
     }
   }
 
+  const isRTL = isLocaleRTL(locale);
+
   return {
     changeLocale,
     locale,
+    isRTL,
     // for specific use cases
     getSavedLocale,
     getLocaleFromUrl,

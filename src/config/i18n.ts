@@ -2,12 +2,10 @@
 import fa from "@/../messages/fa.json";
 
 // Add or remove locales
-export const LOCALES = ["fa", "ar", "en"] as const;
+export const LOCALES = ["fa", "en"] as const;
 export type Locales = typeof LOCALES;
 export type Locale = (typeof LOCALES)[number];
-export const RTL_LOCALES = LOCALES.filter((locale) =>
-  ["fa", "ar"].includes(locale)
-);
+export const RTL_LOCALES = LOCALES.filter((locale) => ["fa"].includes(locale));
 export const LOCALE_REGEX = new RegExp(`^\/(${LOCALES.join("|")})`);
 
 export type ValidLocaleString = (typeof LOCALES)[number];

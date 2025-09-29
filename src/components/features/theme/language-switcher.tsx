@@ -8,7 +8,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import useI18n from "@/hooks/useI18n";
+import useI18n from "@/hooks/use-i18n";
 import { Locale } from "@/config/i18n";
 
 const languages = {

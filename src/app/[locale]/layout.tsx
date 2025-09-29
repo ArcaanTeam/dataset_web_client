@@ -3,6 +3,7 @@ import Providers from "@/providers/providers";
 import type { Metadata } from "next";
 import { getMessages } from "next-intl/server";
 import "../globals.css";
+import clsx from "clsx";
 
 export async function generateMetadata({
   params,
@@ -30,7 +31,7 @@ export default async function RootLayout({
 
   return (
     <html lang={locale} dir={dir}>
-      <body className="antialiased">
+      <body className={clsx("antialiased")}>
         <Providers locale={locale as Locale} messages={messages}>
           {children}
         </Providers>

@@ -2,7 +2,8 @@ import { QueryProvider } from "@/providers/react-query-provider";
 import { Locale, Messages } from "@/config/i18n";
 import { ThemeProvider } from "@/providers/theme-provider";
 import { NextIntlClientProvider } from "next-intl";
-import { PropsWithChildren } from "react";
+import { PropsWithChildren, Suspense } from "react";
+import { AuthProvider } from "@/hooks/use-auth";
 
 interface Props {
   locale: Locale;
@@ -22,7 +23,11 @@ export default function Providers({
         enableSystem
         disableTransitionOnChange
       >
-        <QueryProvider>{children}</QueryProvider>
+        <QueryProvider>
+          <AuthProvider>
+            <Suspense fallback={null}>{children}</Suspense>
+          </AuthProvider>
+        </QueryProvider>
       </ThemeProvider>
     </NextIntlClientProvider>
   );

@@ -9,16 +9,83 @@
     "signup": "Sign Up"
   },
   "auth": {
+    "logo": "DataMarket",
     "login": "Login",
     "signup": "Sign Up",
     "email": "Email",
+    "username": "Username",
     "password": "Password",
     "confirmPassword": "Confirm Password",
-    "forgotPassword": "Forgot Password?",
+    "forgotPassword": "Forgot your password?",
     "noAccount": "Don't have an account?",
     "hasAccount": "Already have an account?",
     "signInWith": "Sign in with",
-    "signUpWith": "Sign up with"
+    "signUpWith": "Sign up with",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "continueWithGoogle": "Continue with Google",
+    "continueWithGitHub": "Continue with GitHub",
+    "resetPassword": "Reset Password",
+    "sendResetLink": "Send Reset Link",
+    "welcomeBack": "Welcome back",
+    "signInToAccount": "Sign in to your DataMarket account",
+    "enterUsername": "Enter your username",
+    "enterPassword": "Enter your password",
+    "enterEmail": "Enter your email",
+    "signingIn": "Signing in...",
+    "signingUp": "Signing up...",
+    "rememberMe": "Remember me",
+
+    "createAccount": "Create Account",
+    "joinDataMarket": "Join DataMarket to buy and sell datasets",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone",
+    "enterFirstName": "Enter your first name",
+    "enterLastName": "Enter your last name",
+    "enterPhone": "Enter your phone number",
+    "creatingAccount": "Creating account...",
+
+    "errors": {
+      "invalidCredentials": "Invalid username or password",
+      "requiredField": "This field is required",
+      "invalidEmail": "Please enter a valid email",
+      "passwordTooShort": "Password must be at least 8 characters",
+      "passwordsDontMatch": "Passwords don't match",
+
+      "invalidPhone": "Please enter a valid phone number",
+      "usernameTaken": "Username is already taken",
+      "emailTaken": "Email is already registered"
+    },
+
+    "landing": {
+      "title": "Complete Platform for Dataset Commerce",
+      "description": "Connect data sellers and buyers in a secure, professional marketplace. Discover high-quality datasets or monetize your data assets."
+    },
+
+    "feature1": {
+      "title": "High Quality",
+      "description": "Curated datasets from verified sellers with quality assurance."
+    },
+    "feature2": {
+      "title": "Secure Transactions",
+      "description": "Protected payments and secure data transfer protocols."
+    },
+    "feature3": {
+      "title": "Trusted Community",
+      "description": "Join thousands of data professionals and researchers."
+    },
+    "feature4": {
+      "title": "Easy Management",
+      "description": "Intuitive tools for uploading, managing, and selling datasets."
+    },
+
+    "trustedBy": "Trusted by data teams at top global companies",
+
+    "signupSuccess": {
+      "message": "Account created successfully!",
+      "redirect": "Redirecting to login page..."
+    }
   },
   "dashboard": {
     "title": "Dataset Marketplace",

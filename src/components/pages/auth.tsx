@@ -1,9 +1,9 @@
 "use client";
 
-import { LoginForm } from "@/components/features/auth/login-form";
-import { SignupForm } from "@/components/features/auth/signup-form";
-import LanguageSwitcher from "@/components/features/theme/language-switcher";
-import ThemeToggle from "@/components/features/theme/theme-toggle";
+import { LoginForm } from "@/components/modules/auth/login-form";
+import { SignupForm } from "@/components/modules/auth/signup-form";
+import LanguageSwitcher from "@/components/modules/theme/language-switcher";
+import ThemeToggle from "@/components/modules/theme/theme-toggle";
 import { Button } from "@/components/ui/button";
 import { Database, Shield, TrendingUp, Users } from "lucide-react";
 import { useTranslations } from "next-intl";

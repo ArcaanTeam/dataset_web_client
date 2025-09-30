@@ -1,12 +1,15 @@
 {
   "nav": {
+    "title": "Data Marketplace",
     "dashboard": "Dashboard",
     "seller": "Seller Dashboard",
     "requests": "Requests",
     "files": "Files",
     "logout": "Logout",
     "login": "Login",
-    "signup": "Sign Up"
+    "signup": "Sign Up",
+    "profile": "Profile",
+    "settings": "Settings"
   },
   "auth": {
     "logo": "DataMarket",
@@ -88,13 +91,33 @@
     }
   },
   "dashboard": {
-    "title": "Dataset Marketplace",
+    "title": "Data Marketplace",
     "subtitle": "Discover and purchase high-quality datasets",
     "search": "Search datasets...",
     "filter": "Filter",
     "sort": "Sort by",
     "viewDetails": "View Details",
-    "requestAccess": "Request Access"
+    "requestAccess": "Request Access",
+    "stats": {
+      "datasets": "1000+ Datasets",
+      "sellers": "Verified Sellers",
+      "quality": "Quality Guaranteed"
+    },
+    "filters": {
+      "allCategories": "All Categories",
+      "sortBy": "Sort by",
+      "mostRecent": "Most Recent",
+      "mostPopular": "Most Popular",
+      "nameAZ": "Name A-Z"
+    },
+    "datasetsFound": "{count} datasets found",
+    "noDatasets": {
+      "title": "No datasets found",
+      "searchMessage": "Try adjusting your search terms",
+      "defaultMessage": "No datasets available at the moment",
+      "clearSearch": "Clear Search"
+    },
+    "loadMore": "Load More Datasets"
   },
   "seller": {
     "title": "Seller Dashboard",
